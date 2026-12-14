@@ -1,0 +1,6 @@
+{
+  "name": "Friday",
+  "description": "Personal real-time AI voice assistant with hands-free Hey Friday wake-word activation, Gmail & Google Calendar integration, and custom ElevenLabs voice playback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
